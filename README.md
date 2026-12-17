@@ -4,7 +4,7 @@
 
 ResNet18 전이학습으로 흉부 X-ray를 **정상**과 **심장비대(Cardiomegaly)**로 분류한 프로젝트입니다.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](여기에_Colab_노트북_링크)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1ODI5rPDyrlXLUlJtqVhByyArYhU8tWbW?usp=sharing)
 
 ---
 
